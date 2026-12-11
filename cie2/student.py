@@ -5,3 +5,4 @@ else
 print("Not Elegible for vote")
 print("Voters name")
 print("Welcome to python")
+print("Welcome to C lab")
