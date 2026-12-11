@@ -4,3 +4,4 @@ print("Elegible for vote")
 else
 print("Not Elegible for vote")
 print("Voters name")
+print("Welcome to python")
