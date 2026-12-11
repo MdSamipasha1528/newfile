@@ -3,3 +3,4 @@ if(n>=18)
 print("Elegible for vote")
 else
 print("Not Elegible for vote")
+print("Voters name")
