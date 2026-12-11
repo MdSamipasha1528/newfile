@@ -1,0 +1,5 @@
+n=int(input("Enter the number:"))
+if(n>=18)
+print("Elegible for vote")
+else
+print("Not Elegible for vote")
